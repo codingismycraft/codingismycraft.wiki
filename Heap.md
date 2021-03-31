@@ -58,3 +58,6 @@ def children(index):
     right = 2 * (index + 1)
     return left, right
 ```
+
+### Adding a value to a heap
+
