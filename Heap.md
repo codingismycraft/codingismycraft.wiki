@@ -38,7 +38,7 @@ Can be represented with the following array:
 
 <img src="https://user-images.githubusercontent.com/67707281/113205645-857a2600-923c-11eb-9e24-bd99381cf2ab.png" width="580">
 
-Note that for any item in the array we can get the index of its parent using the following formula:
+Note that for any item in the array we can get the index of its parent using the following code:
 
 ```python
 def get_parent(index):    
@@ -50,4 +50,11 @@ def get_parent(index):
         return index // 2
 ```
 
+And we can also get the children indexes for a parent using the following code:
 
+```python
+def children(index):
+    left = index * 2 + 1
+    right = 2 * (index + 1)
+    return left, right
+```
