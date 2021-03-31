@@ -32,6 +32,12 @@ Example
 
 The following heap:
 
-<img src="https://user-images.githubusercontent.com/67707281/113203701-5b276900-923a-11eb-9396-be95d1fea575.jpeg" width="480">
+<img src="https://user-images.githubusercontent.com/67707281/113203701-5b276900-923a-11eb-9396-be95d1fea575.jpeg" width="580">
+
+Can be represented with the following array:
+
+<img src="https://user-images.githubusercontent.com/67707281/113204183-fddfe780-923a-11eb-9ca4-0b2281fe1985.png" width="580">
+
+
 
 
