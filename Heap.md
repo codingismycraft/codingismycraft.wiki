@@ -24,6 +24,10 @@ Example of a MaxHeap:
 
 
 
+**Representing a complete tree as an array**
 
+A complete tree can be stored as an array assuming that each layer is added sequentialy.
+
+Example 
 
 
