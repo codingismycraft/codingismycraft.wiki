@@ -18,6 +18,12 @@ Example of a non complete tree:
 
 A Complete Tree containing nodes that all of their descendants are either larger (MinHeap) or smaller (MaxHeap) than their descendands.
 
+Example of a MaxHeap:
+
+<img src="https://user-images.githubusercontent.com/67707281/113203244-c886ca00-9239-11eb-961d-a3b1a457b40c.png" width="480">
+
+
+
 
 
 
