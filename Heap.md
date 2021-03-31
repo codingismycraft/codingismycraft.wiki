@@ -30,4 +30,8 @@ A complete tree can be stored as an array assuming that each layer is added sequ
 
 Example 
 
+The following heap:
+
+<img src="https://user-images.githubusercontent.com/67707281/113203701-5b276900-923a-11eb-9396-be95d1fea575.jpeg" width="480">
+
 
