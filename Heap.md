@@ -36,7 +36,7 @@ The following heap:
 
 Can be represented with the following array:
 
-<img src="https://user-images.githubusercontent.com/67707281/113204183-fddfe780-923a-11eb-9ca4-0b2281fe1985.png" width="580">
+<img src="https://user-images.githubusercontent.com/67707281/113205645-857a2600-923c-11eb-9e24-bd99381cf2ab.png" width="580">
 
 
 
