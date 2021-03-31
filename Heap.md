@@ -38,6 +38,16 @@ Can be represented with the following array:
 
 <img src="https://user-images.githubusercontent.com/67707281/113205645-857a2600-923c-11eb-9e24-bd99381cf2ab.png" width="580">
 
+Note that for any item in the array we can get the index of its parent using the following formula:
 
+```python
+def get_parent(index):    
+    if index <= 0:
+        return -1
+    elif index % 2 == 0:
+        return index // 2 - 1
+    else:
+        return index // 2
+```
 
 
