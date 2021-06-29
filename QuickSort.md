@@ -39,9 +39,6 @@ def partition(v, low, hi):
     """
 ```
 
-
-
-
-
+It is important to know that this function on top of its return value it also has a `side effect` since it changes the sequence of the elements in the passed in list; doing so allows the alogrithm to rearange the array `in-place` without the need of additional memory allocations.
 
 
