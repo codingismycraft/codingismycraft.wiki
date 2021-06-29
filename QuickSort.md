@@ -22,6 +22,23 @@ The following picture helps to understand better what is meant here:
 
 <img src="https://user-images.githubusercontent.com/67707281/123842628-fc2bcb80-d8de-11eb-9596-8accf33d5909.gif" width="480">
 
+### Implementing a partioning algorithm in python
+
+The signature of the partition function can be the following:
+
+```python
+def partition(v, low, hi):
+    """Partition a portion of the passed in array.
+    
+    :param list v: The list to partition.
+    :param int low: The first index of the portion to partition.
+    :param int hi: The last index of the portion to partition.
+    """
+```
+
+
+
+
 
 
 
