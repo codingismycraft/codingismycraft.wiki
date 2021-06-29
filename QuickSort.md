@@ -22,9 +22,7 @@ The following picture helps to understand better what is meant here:
 
 <img src="https://user-images.githubusercontent.com/67707281/123847117-2b910700-d8e4-11eb-997e-a927cf533272.png" width="480">
 
-### Implementing a partioning algorithm in python
-
-The signature of the partition function can be the following:
+### Implementing the partioning algorithm in python
 
 ```python
 def partition(v, low, hi):
