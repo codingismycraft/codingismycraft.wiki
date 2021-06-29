@@ -33,10 +33,30 @@ def partition(v, low, hi):
     :param list v: The list to partition.
     :param int low: The first index of the portion to partition.
     :param int hi: The last index of the portion to partition.
-    
+
     :return: The index of the partitioned element.
     :rtype: int
+    
+    :raise: ValueError.
     """
+    if low > hi or hi >= len(v):
+        raise ValueError("Invalid range was passed to partition function.")
+
+    if low == hi:
+        return low
+
+    index = low
+
+    while low < hi:
+        if v[low] < v [hi]:
+            swap(v, index, low)
+            index += 1
+        low += 1
+
+    if v[index] >= v[hi]:
+        swap(v, index, hi)
+
+    return index
 ```
 
 It is important to know that this function on top of its return value it also has a `side effect` since it changes the sequence of the elements in the passed in list; doing so allows the alogrithm to rearange the array `in-place` without the need of additional memory allocations.
