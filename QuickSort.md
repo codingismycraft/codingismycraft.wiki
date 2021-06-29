@@ -29,10 +29,13 @@ The signature of the partition function can be the following:
 ```python
 def partition(v, low, hi):
     """Partition a portion of the passed in array.
-    
+
     :param list v: The list to partition.
     :param int low: The first index of the portion to partition.
     :param int hi: The last index of the portion to partition.
+    
+    :return: The index of the partitioned element.
+    :rtype: int
     """
 ```
 
