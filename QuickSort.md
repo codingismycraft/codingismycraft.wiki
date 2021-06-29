@@ -20,7 +20,7 @@ note that at index `3` we have the value `7` which 'breaks' the array to lower a
 
 The following picture helps to understand better what is meant here:
 
-<img src="https://user-images.githubusercontent.com/67707281/123842628-fc2bcb80-d8de-11eb-9596-8accf33d5909.gif" width="480">
+<img src="https://user-images.githubusercontent.com/67707281/123847117-2b910700-d8e4-11eb-997e-a927cf533272.png" width="480">
 
 ### Implementing a partioning algorithm in python
 
