@@ -4,7 +4,24 @@ By `partitioning` we refer in a procedure that receives an array that is been re
 
 **Example of partitioning**
 
-Let's assume the following array:
+Let's assume the array: 
 
-![qsort](https://user-images.githubusercontent.com/67707281/123842628-fc2bcb80-d8de-11eb-9596-8accf33d5909.gif)
+```
+[2, 1, 3, 9, 8, 7]
+```
+
+A partition of it is the following:
+
+```
+[2, 1, 3, 7, 8, 9]
+```
+
+note that at index `3` we have the value `7` which 'breaks' the array to lower and larger than it sub-arrays.
+
+The following picture helps to understand better what is meant here:
+
+<img src="https://user-images.githubusercontent.com/67707281/123842628-fc2bcb80-d8de-11eb-9596-8accf33d5909.gif" width="480">
+
+
+
 
