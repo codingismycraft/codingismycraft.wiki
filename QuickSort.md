@@ -59,4 +59,8 @@ def partition(v, low, hi):
 
 It is important to know that this function on top of its return value it also has a `side effect` since it changes the sequence of the elements in the passed in list; doing so allows the alogrithm to rearange the array `in-place` without the need of additional memory allocations.
 
+To understand the algorithm above think of the `index` as a location of the array that guarantees that all items before it are less that a specific value; in our case this value happens to be the last value of the array.  The initial condition for `index` can be visualized as follows:
+
+
+
 
