@@ -89,11 +89,15 @@ First to keep things simpler we sort the items by their weight:
 |3    | 8 Kg     |     $17       |
 
 
-Assume that we have one bag for each **discreet** weight:
+Create one bag for each **discreet** weight:
 
 ![bags](https://user-images.githubusercontent.com/67707281/124663097-a4113e00-de77-11eb-80ed-22a3a47cd150.png)
 
+Now let's pretend that we only have the first item of our 
+list; if this is the case this item which weighs 3kg fits 
+to the following bags that are colored with green:
 
+![bag-3](https://user-images.githubusercontent.com/67707281/124664998-31559200-de7a-11eb-9ba1-2b7a3bb655bf.png)
 
 
 
