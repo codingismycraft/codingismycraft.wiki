@@ -67,3 +67,11 @@ as can be seen in the following table:
 |1   |   1 |  0  |
 |1   |   1 |  1  |
 
+It is obvious that this solution does not scale well since its
+complexity is very high and it will result in very slow running
+times. 
+
+The solution to a faster algorithm is based in what is called 
+**dynamic programming** which is based on the **memoization** 
+of previous results using the technique that is described next.
+
