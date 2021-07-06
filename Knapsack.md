@@ -43,5 +43,6 @@ them by total_value of the bag we are getting the following:
 |3         |   3Kg          |  $6           |
 
 
-
+So, the combination that maximizes **total value** while not
+exceding the **capacity** of the bag consists of the items: **2** and **3**.
 
