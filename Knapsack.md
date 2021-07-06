@@ -77,8 +77,19 @@ of previous results using the technique that is described next.
 
 ## Description of effective Knapsak solution
 
-Following our previous example let's assume that we have one bag
-for each **discreet** weight.
+Let's consider the same example we have used above and try to 
+find a faster algotithm to solve the problem.
+
+First to keep things simpler we sort the items by their weight:
+
+|index|weight    |      value    |
+|-----|----------|:-------------:|
+|1    | 3 Kg     |     $6        |
+|2    | 4 Kg     |     $12       |
+|3    | 8 Kg     |     $17       |
+
+
+Assume that we have one bag for each **discreet** weight:
 
 ![bags](https://user-images.githubusercontent.com/67707281/124663097-a4113e00-de77-11eb-80ed-22a3a47cd150.png)
 
