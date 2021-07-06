@@ -75,3 +75,15 @@ The solution to a faster algorithm is based in what is called
 **dynamic programming** which is based on the **memoization** 
 of previous results using the technique that is described next.
 
+## Description of effective Knapsak solution
+
+Following our previous example let's assume that we have one bag
+for each **discreet** weight.
+
+
+
+
+
+
+
+
