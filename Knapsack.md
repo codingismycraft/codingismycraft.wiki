@@ -80,7 +80,7 @@ of previous results using the technique that is described next.
 Following our previous example let's assume that we have one bag
 for each **discreet** weight.
 
-
+![bags](https://user-images.githubusercontent.com/67707281/124663097-a4113e00-de77-11eb-80ed-22a3a47cd150.png)
 
 
 
