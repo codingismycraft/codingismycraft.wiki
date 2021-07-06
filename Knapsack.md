@@ -4,7 +4,7 @@ We have a set of items; each item have a **weight** and a **value**
 
 We also have a container that can carry up to a specific **total weight** (let's call this **capacity**).
 
-The objective is to find the collection of items that can fit in the container (meaning their total **weight** will be less or equal to the **capacity** of the container).
+The objective is to find the collection of items that can fit in the container (meaning their total **weight** will be less or equal to the **capacity** of the container) while maximizing the **total value**.
 
 Each item can either be contained or not (meaning we cannot use fractional quantities).
 
@@ -12,11 +12,25 @@ Each item can either be contained or not (meaning we cannot use fractional quant
 
 Assume we have the following items:
 
-|weight    |      value    |
-|----------|:-------------:|
-| 8 Kg     |     $17       |
-| 4 Kg     |     $12       |
-| 3 Kg     |     $6        |
+|index|weight    |      value    |
+|-----|----------|:-------------:|
+|1    | 8 Kg     |     $17       |
+|2    | 4 Kg     |     $12       |
+|3    | 3 Kg     |     $6        |
     
+and a **bag** that can hold up to **10 Kg**
+
+
+|Items|total weight         |total value    |
+|----------|----------------|:-------------:|
+|1         |   8kg          |  $17          |
+|2         |   4Kg          |  $12          |
+|3         |   3Kg          |  $6           |
+|1 - 2     |  12Kg          |  $29          |
+|1 - 3     |  11Kg          |  $23          |
+|2 - 3     |   7Kg          |  $18          |
+|1 - 2 - 3 |  19Kg          |  $35          |
+
+
 
 
