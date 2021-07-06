@@ -26,7 +26,7 @@ and a **bag** that can hold up to **10 Kg**
 |1         |   8kg          |  $17          |
 |2         |   4Kg          |  $12          |
 |3         |   3Kg          |  $6           |
-|1 - 2     |  12Kg          |  $29          |
+|1 - 2     |  <span style="color:blue">12Kg</span>          |  $29          |
 |1 - 3     |  11Kg          |  $23          |
 |2 - 3     |   7Kg          |  $18          |
 |1 - 2 - 3 |  19Kg          |  $35          |
