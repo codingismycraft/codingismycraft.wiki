@@ -14,9 +14,9 @@ Assume we have the following items:
 
 |weight    |      value    |
 |----------|:-------------:|
-| 8 Kg |  $17 |
-| 4 Kg |    $12   |
-| 3 Kg | $6 |
+| 8 Kg     |     $17       |
+| 4 Kg     |     $12       |
+| 3 Kg     |     $6        |
     
 
 
