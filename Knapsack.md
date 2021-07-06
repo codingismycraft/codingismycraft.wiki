@@ -46,3 +46,15 @@ them by total_value of the bag we are getting the following:
 So, the combination that maximizes **total value** while not
 exceding the **capacity** of the bag consists of the items: **2** and **3**.
 
+## Analysis of the example
+
+In our example we have three items which result in eight possible
+combinations of them (including the empty set which is not part of
+the above solution).
+
+It is easy to realize that all the possible combinations are given by
+the following formula:
+
+
+
+
