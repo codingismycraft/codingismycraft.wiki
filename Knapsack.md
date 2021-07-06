@@ -56,5 +56,5 @@ It is easy to realize that all the possible combinations are given by
 the following formula:
 
 
-
+![CodeCogsEqn](https://user-images.githubusercontent.com/67707281/124660861-c6ee2300-de74-11eb-99e6-eb12cfead8c6.gif)
 
