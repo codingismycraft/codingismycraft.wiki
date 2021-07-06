@@ -20,16 +20,27 @@ Assume we have the following items:
     
 and a **bag** that can hold up to **10 Kg**
 
+All the possible combinations that we can have from the given items are the following:
 
 |Items|total weight         |total value    |
 |----------|----------------|:-------------:|
 |1         |   8kg          |  $17          |
 |2         |   4Kg          |  $12          |
 |3         |   3Kg          |  $6           |
-|1 - 2     |  <span style="color:blue">12Kg</span>          |  $29          |
+|1 - 2     |  12Kg          |  $29          |
 |1 - 3     |  11Kg          |  $23          |
 |2 - 3     |   7Kg          |  $18          |
 |1 - 2 - 3 |  19Kg          |  $35          |
+
+While if we remove the combinations that exceed the **capacity** and sort
+them by total_value of the bag we are getting the following:
+
+|Items|total weight         |total value    |
+|----------|----------------|:-------------:|
+|2 - 3     |   7Kg          |  $18          |
+|1         |   8kg          |  $17          |
+|2         |   4Kg          |  $12          |
+|3         |   3Kg          |  $6           |
 
 
 
