@@ -93,8 +93,7 @@ and assume that we have 11 bags, one for each
 ![bags](https://user-images.githubusercontent.com/67707281/124663097-a4113e00-de77-11eb-80ed-22a3a47cd150.png)
 
 
-**Note that the weight of each bag is the same as its 0-based **
-**index if we see them as a list.**
+**_Note that the weight of each bag is the same as its 0-based index if we see them as a list._**
 
 
 Now let's pretend that we only have the first item of our 
