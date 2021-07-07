@@ -140,7 +140,7 @@ The next step is to add the item with weight 4Kg and value $12.
 
 Iterating though the bags things do not change until we reach the
 bag with capacity 4kg. There since the bag has value $8 we remove
-from it the contained items and insert the currect one giving a 
+from it the contained items and insert the current one giving a 
 value of $12.
 
 Going to the next item which has capacity of 5Kg its existing value
@@ -152,7 +152,7 @@ item to the current bag which brings it to a value of $14 and remaining
 capacity of 0Kg. After this we continue the iteration following the
 same logic.
 
-The next intersting thing happens when we reach the bag with capacity
+The next interesting thing happens when we reach the bag with capacity
 7Kg.  As before the current item fits in the bag and has a larger
 value than what is already contained in it (12Kg > 8Kg) so we go ahead
 and remove the existing items and replace them with the new one.
