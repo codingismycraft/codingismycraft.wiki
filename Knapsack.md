@@ -124,6 +124,7 @@ remove the previous item and add the new one.
 
 Moving forward we reach the bag with capacity 4Kg which has
 the first item inside meaning that its value is $2 and its
-capacity is 3Kg (4 - 1).Since the new item weights 3Kg it means
-that we can add it to the bag which now will have a value of $8.
+capacity is 3Kg (4 - 1). Since the new item weights 3Kg it means
+that we can add it to the bag which now will have a value of $8; the
+rest of the bags follow the same logic.
 
