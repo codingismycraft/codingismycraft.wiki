@@ -97,8 +97,10 @@ and assume that we have 11 bags, one for each
 
 
 Now let's pretend that we only have the first item of our 
-list; if this is the case this item which weighs 3kg fits 
-to the following bags that are colored with green:
+list which weighs 1kg having a value of $2 and try to insert it 
+to all the bags that it fits into.
+
+This can be seen schematically in this picture (green bags can hold the item):
 
 ![bag-3](https://user-images.githubusercontent.com/67707281/124664998-31559200-de7a-11eb-9ba1-2b7a3bb655bf.png)
 
