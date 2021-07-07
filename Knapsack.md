@@ -8,7 +8,7 @@ The objective is to find the collection of items that can fit in the container (
 
 Each item can either be contained or not (meaning we cannot use fractional quantities).
 
-## An example
+## An example of a brutal solution
 
 Assume we have the following items:
 
