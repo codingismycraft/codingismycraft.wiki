@@ -77,17 +77,15 @@ of previous results using the technique that is described next.
 
 ## Description of effective Knapsak solution
 
-Let's consider the same example we have used above and try to 
-find a faster algotithm to solve the problem.
+Similarly to the previous example let's assume a maximum
+capacity of 10kg and the following items (sorted by weight):
 
-First to keep things simpler we sort the items by their weight:
-
-|index|weight    |      value    |
-|-----|----------|:-------------:|
-|1    | 3 Kg     |     $6        |
-|2    | 4 Kg     |     $12       |
-|3    | 8 Kg     |     $17       |
-
+|index|weight    |      value   |
+|-----|----------|:------------:|
+|1    | 1 Kg     |     $2       |
+|2    | 3 Kg     |     $6       |
+|3    | 4 Kg     |     $12      |
+|3    | 8 Kg     |     $17      |
 
 Create one bag for each **discreet** weight:
 
