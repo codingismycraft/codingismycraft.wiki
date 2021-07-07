@@ -102,8 +102,7 @@ to all the bags that it fits into.
 
 This can be seen schematically in this picture (green bags can hold the item):
 
-![bag-3](https://user-images.githubusercontent.com/67707281/124664998-31559200-de7a-11eb-9ba1-2b7a3bb655bf.png)
-
+![bags-4](https://user-images.githubusercontent.com/67707281/124688927-9ecae800-dea5-11eb-970e-a85eef7421d7.png)
 
 
 
