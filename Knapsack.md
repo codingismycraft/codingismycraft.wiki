@@ -85,7 +85,6 @@ capacity of 10kg and the following items (sorted by weight):
 |1    | 1 Kg     |     $2       |
 |2    | 3 Kg     |     $6       |
 |3    | 4 Kg     |     $12      |
-|3    | 8 Kg     |     $17      |
 
 and assume that we have 11 bags, one for each 
 **discreet** weight as can be seen here:
@@ -127,4 +126,46 @@ the first item inside meaning that its value is $2 and its
 capacity is 3Kg (4 - 1). Since the new item weights 3Kg it means
 that we can add it to the bag which now will have a value of $8; the
 rest of the bags follow the same logic.
+
+Finally, lets process the last available item:
+
+![bags-14](https://user-images.githubusercontent.com/67707281/124791686-484bc100-df1a-11eb-8193-715540402fa4.png)
+
+The next step is to add the item with weight 4Kg and value $12.
+
+Iterating though the bags things do not change until we reach the
+bag with capacity 4kg. There since the bag has value $8 we remove
+from it the contained items and insert the currect one giving a 
+value of $12.
+
+Going to the next item which has capacity of 5Kg its existing value
+is $8; note that the current item has a value of $12 and if we add it
+as we did before we still have a remaining capacity of 1Kg (5Kg - 4Kg).
+Since we already have a bag with capacity $1 which holds an item with
+weight 1Kg and value $2 we utilize the remaining capacity and add this
+item to the current bag which brings it to a value of $14 and remaining
+capacity of 0Kg. After this we continue the iteration following the
+same logic.
+
+The next intersting thing happens when we reach the bag with capacity
+7Kg.  As before the current item fits in the bag and has a larger
+value than what is already contained in it (12Kg > 8Kg) so we go ahead
+and remove the existing items and replace them with the new one.
+
+At this point the bag has a value of $12 and a remaining capacity
+of 3Kg (7Kg-4kg); as we did before we can use this capacity by adding
+to it the item we currently have in the bag with capacity 3Kg which 
+has a value $6 and weight 3Kg.  Doing so we result in a bag with value
+$18 and remaining capacity 0Kg.
+
+Following the same iteration, the next bag to fill has a capacity of 8Kg
+and an value of $8 so we can substitute its contents with the current
+item which has a value $12 and a weight of $4. After we do so the value
+becomes $12 and the remaining capacity 4Kg; as we did before we add the
+items from the bag with capacity 4Kg and value of $8 which brings the 
+value to $20 and the remaining capacity to $2Kg.  
+
+Repeating to the end of the available bags there are no more changes
+so the maximum value we can get is $20.
+
 
