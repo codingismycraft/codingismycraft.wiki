@@ -94,6 +94,7 @@ and assume that we have 11 bags, one for each
 
 **_Note that the weight of each bag is the same as its 0-based index if we see them as a list._**
 
+**Processing the first item **
 
 Now let's pretend that we only have the first item of our 
 list which weighs 1kg having a value of $2 and try to insert it 
@@ -107,6 +108,8 @@ As we can see the first bag which has a capacity of 1
 can hold the item; adding it to the bag increases the
 value by $2 and decreases the remaining capacity to 0.
 (The same process is repeated for all the bags).
+
+**Processing the second item **
 
 Now let's use the second item which has a weight of 3kg
 and value of $6.
@@ -126,6 +129,8 @@ the first item inside meaning that its value is $2 and its
 capacity is 3Kg (4 - 1). Since the new item weights 3Kg it means
 that we can add it to the bag which now will have a value of $8; the
 rest of the bags follow the same logic.
+
+**Processing the third item **
 
 Finally, lets process the last available item:
 
