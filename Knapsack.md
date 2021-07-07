@@ -104,6 +104,14 @@ This can be seen schematically in this picture (green bags can hold the item):
 
 ![bags-12](https://user-images.githubusercontent.com/67707281/124693142-e7d26a80-deac-11eb-817d-5504944a2938.png)
 
+As we can see the first bag which has a capacity of 1
+can hold the item; adding it to the bag increases the
+value by $2 and decreases the remaining capacity to 0.
+(The same process is repeated for all the bags).
+
+Now let's use the second item which has a weight of 3kg
+and value of $6.
+
 ![bags-13](https://user-images.githubusercontent.com/67707281/124693174-f751b380-deac-11eb-89e7-5963d68872de.png)
 
 
