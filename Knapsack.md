@@ -104,5 +104,7 @@ This can be seen schematically in this picture (green bags can hold the item):
 
 ![bags-4](https://user-images.githubusercontent.com/67707281/124688927-9ecae800-dea5-11eb-970e-a85eef7421d7.png)
 
+![bags-5](https://user-images.githubusercontent.com/67707281/124691538-f66b5280-dea9-11eb-8c6a-0437caa4f655.png)
+
 
 
