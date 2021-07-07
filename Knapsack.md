@@ -87,7 +87,8 @@ capacity of 10kg and the following items (sorted by weight):
 |3    | 4 Kg     |     $12      |
 |3    | 8 Kg     |     $17      |
 
-Create one bag for each **discreet** weight:
+and assume that we have 11 bags, one for each 
+**discreet** weight as can be seen here:
 
 ![bags](https://user-images.githubusercontent.com/67707281/124663097-a4113e00-de77-11eb-80ed-22a3a47cd150.png)
 
