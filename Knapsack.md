@@ -193,7 +193,7 @@ it as an algorithm that conforms to the following input and output:
         
         * The total value of the items is the maximum possible
 
-### Algorithm using dynamic programming
+## Algorithm using dynamic programming
 
 Add a sudo item having weight and value set to 0.
 
