@@ -215,6 +215,8 @@ Sort items by weight.
 
 Create a two dimentional table with a row for each item and a column for each weight from 0 to the capacity (inluding it) as can be seen here:
 
+![bags-15](https://user-images.githubusercontent.com/67707281/124991751-10bf4080-e010-11eb-9d38-9897cc84f570.png)
+
 
 
 To update item i, j where i is them item and j the bag:
