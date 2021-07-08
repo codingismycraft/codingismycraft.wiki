@@ -200,3 +200,15 @@ Based on the input and output as was discussed above the signature of the knapsa
 ```python
 def solve_knapsack(items, capacity)
 ```
+
+** Item Class**
+
+To simplify data accessing and avoid holding item weithts and values using separate arrays create a class to encacpsulate them:
+
+```python
+class Item:
+    def __init__(self, weight, value):
+        self.weight = weight
+        self.value = value
+```
+
