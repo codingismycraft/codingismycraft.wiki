@@ -217,28 +217,34 @@ Create a two dimentional table with a row for each item and a column for each we
 
 ![bags-15](https://user-images.githubusercontent.com/67707281/124991751-10bf4080-e010-11eb-9d38-9897cc84f570.png)
 
+Start updating the table (lets call it **bags**) from the first
+item (index 1) to the last and for each row iterate though all
+the **bags**.
+
+Update a **bags** value following the following logic:
+
+It the item's weight is more than the **bags** index, this
+means that it does not fit so use the exiting value (which
+was assigned from the previous item).
+
+If the item's weight is less or equal tothe **bags** index, this
+means that it fits so take the maximum value from the following 
+two:
+
+The existing value (was assigned from the previous item).
+
+The value of adding the current item and filling the leftover
+capacity using the value that corresponds to the previously
+assigned value for the left over weight.
 
 
 To update item i, j where i is them item and j the bag:
 
+```
 If item[i].weight > j:
     Bag[i,j] = Bag[i-1, j]
 else:
     remaining_capacity = j - item[i].weight
     v1 = item[i].v + Bag[i-1, remaining_capacity]
     Bag[i,j] = max(v1, Bag[i-1, j])
-
-
-
-
-**Sort items by weight**
-
-
-
-```python
-class Item:
-    def __init__(self, weight, value):
-        self.weight = weight
-        self.value = value
 ```
-
