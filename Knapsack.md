@@ -303,5 +303,4 @@ Given the following items:
 And following the algortithm that is describe above we end up with the following 
 **bags** table:
 
-![knapsack-table-1](https://user-images.githubusercontent.com/67707281/125003507-576b6580-e025-11eb-9194-3a0aacf046aa.png)
-
+![knapsack-table-1](https://user-images.githubusercontent.com/67707281/125003761-ec6e5e80-e025-11eb-9c15-bb5eea4d6842.png)
