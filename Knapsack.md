@@ -197,4 +197,6 @@ it as an algorithm that conforms to the following input and output:
 
 Based on the input and output as was discussed above the signature of the knapsack function can be expressed as following:
 
-
+```python
+def solve_knapsack(items, capacity)
+```
