@@ -174,7 +174,7 @@ Repeating to the end of the available bags there are no more changes
 so the maximum value we can get is $20.
 
 
-## Python Implementation
+## Input and output for a knapsack solver
 
 Now that we have an understanding of an empirical solution let's express
 it as an algorithm that conforms to the following input and output:
