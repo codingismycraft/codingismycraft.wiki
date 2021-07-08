@@ -288,3 +288,19 @@ def solve_knapsack(weight, value, capacity):
                 bags[item_index][bag_index] = max(v1, v2)
     return bags[-1][-1]
 ```
+## An example of the dynamic solution
+
+Given the following items:
+
+|weight    |      value    |
+|----------|:-------------:|
+| 8 Kg     |     $17       |
+| 4 Kg     |     $12       |
+| 3 Kg     |     $6        |
+| 5 Kg     |     $12       |
+| 1 Kg     |     $2        |
+
+And following the algortithm that is describe above we end up with the following 
+**bags** table:
+
+
