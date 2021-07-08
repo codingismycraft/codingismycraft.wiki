@@ -198,12 +198,36 @@ it as an algorithm that conforms to the following input and output:
 Based on the input and output as was discussed above the signature of the knapsack function can be expressed as following:
 
 ```python
-def solve_knapsack(items, capacity)
+def solve_knapsack(weight, value, capacity):
+    """Solves the knapsack problem.
+    
+    :param list weight: A list of integers representing item weights.
+    :param list value: A list of integers representing item values.
+    :param int capacity: The maximum capacity of the knapsack bag.
+    """
 ```
 
-**Item Class**
+### Algorithm
 
-To simplify data accessing and avoid holding item weithts and values using separate arrays create a class to encacpsulate them:
+Sort items by weight.
+
+Create a two dimentional table with rows fr
+
+To update item i, j where i is them item and j the bag:
+
+If item[i].weight > j:
+    Bag[i,j] = Bag[i-1, j]
+else:
+    remaining_capacity = j - item[i].weight
+    v1 = item[i].v + Bag[i-1, remaining_capacity]
+    Bag[i,j] = max(v1, Bag[i-1, j])
+
+
+
+
+**Sort items by weight**
+
+
 
 ```python
 class Item:
