@@ -248,3 +248,57 @@ else:
     v1 = item[i].v + Bag[i-1, remaining_capacity]
     Bag[i,j] = max(v1, Bag[i-1, j])
 ```
+
+## Python Implementation 
+
+```python
+def solve_knapsack(weight, value, capacity):
+    """Solves the knapsack problem.
+
+    :param list weight: A list of integers representing item weights.
+    :param list value: A list of integers representing item values.
+    :param int capacity: The maximum capacity of the knapsack bag.
+    
+    :returns: The maximum value that can fit in the bag.
+    :rtype: int
+    """
+    assert len(weight) == len(value), "Weights and values do not match."
+
+    # Add a dummy item with weight and value set to 0.
+
+    weight = weight + [0]
+    value = value + [0]
+
+    number_of_items = len(weight)
+
+    # Sort the items by weight
+    items = [(w, v) for w, v in zip(weight, value)]
+    items.sort(key=lambda item: item[0])
+
+    weight, value = [], []
+
+    for w, v in items:
+        weight.append(w)
+        value.append(v)
+
+    # Create a two dimensional array; cols represent smaller bags which
+    # capacity starting from 0 to capacity while rows represent each item:
+    bags = [[0] * (capacity + 1) for _ in range(0, number_of_items)]
+
+    for item_index in range(1, number_of_items):
+        w = weight[item_index]
+        v = value[item_index]
+        for bag_index in range(1, capacity + 1):
+            current_capacity = bag_index
+            if w > current_capacity:
+                # Does not fit, use previous
+                bags[item_index][bag_index] = bags[item_index-1][bag_index]
+            else:
+                # Lets see if adding the item and filling the bag
+                # results to a larger value from the previous
+                # (We should use the larger of the two!
+                v1 = v + bags[item_index-1][current_capacity - w]
+                v2 = bags[item_index-1][bag_index]
+                bags[item_index][bag_index] = max(v1, v2)
+    return bags[-1][-1]
+```
