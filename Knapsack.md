@@ -209,9 +209,13 @@ def solve_knapsack(weight, value, capacity):
 
 ### Algorithm
 
+Add a sudo item having weight and value set to 0.
+
 Sort items by weight.
 
-Create a two dimentional table with rows fr
+Create a two dimentional table with a row for each item and a column for each weight from 0 to the capacity (inluding it) as can be seen here:
+
+
 
 To update item i, j where i is them item and j the bag:
 
