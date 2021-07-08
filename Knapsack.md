@@ -174,3 +174,27 @@ Repeating to the end of the available bags there are no more changes
 so the maximum value we can get is $20.
 
 
+## Python Implementation
+
+Now that we have an understanding of an empirical solution let's express
+it as an algorithm that conforms to the following input and output:
+
+**Input**
+
+    * A list of items having two properties: weight and value.
+    
+    * A bag having one property: maximum_capacity
+
+**Output**
+
+    A subset of the list items conforming to the following constraints:
+
+        * Total weight is less that the maximum capacity of the bag
+        
+        * The total value of the items is the maximum possible
+
+**Signature**
+
+Based on the input and output as was discussed above the signature of the knapsack function can be expressed as following:
+
+
