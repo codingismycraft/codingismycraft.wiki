@@ -304,3 +304,5 @@ And following the algortithm that is describe above we end up with the following
 **bags** table:
 
 ![knapsack-table-1](https://user-images.githubusercontent.com/67707281/125003761-ec6e5e80-e025-11eb-9c15-bb5eea4d6842.png)
+
+The last item which (with the red background) is the solution of the problem in terms of the maximum value that consists of items that can fit in the bag.
