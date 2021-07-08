@@ -193,21 +193,7 @@ it as an algorithm that conforms to the following input and output:
         
         * The total value of the items is the maximum possible
 
-**Signature**
-
-Based on the input and output as was discussed above the signature of the knapsack function can be expressed as following:
-
-```python
-def solve_knapsack(weight, value, capacity):
-    """Solves the knapsack problem.
-    
-    :param list weight: A list of integers representing item weights.
-    :param list value: A list of integers representing item values.
-    :param int capacity: The maximum capacity of the knapsack bag.
-    """
-```
-
-### Algorithm
+### Algorithm using dynamic programming
 
 Add a sudo item having weight and value set to 0.
 
