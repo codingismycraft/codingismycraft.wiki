@@ -201,7 +201,7 @@ Based on the input and output as was discussed above the signature of the knapsa
 def solve_knapsack(items, capacity)
 ```
 
-** Item Class**
+**Item Class**
 
 To simplify data accessing and avoid holding item weithts and values using separate arrays create a class to encacpsulate them:
 
