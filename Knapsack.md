@@ -364,7 +364,7 @@ capacity of the knapsack.
 
 Since we are iterating though all of the elements of the N x M table the **time** complexity of the dynamic solution will be:
 
- ![CodeCogsEqn (2)](https://user-images.githubusercontent.com/67707281/125008813-4d4f6400-e031-11eb-87c5-2fa8675d869f.gif).
+ ![CodeCogsEqn (2)](https://user-images.githubusercontent.com/67707281/125008813-4d4f6400-e031-11eb-87c5-2fa8675d869f.gif)
  
 
 **Space Complexity**
