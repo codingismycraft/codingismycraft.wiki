@@ -1,8 +1,5 @@
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/P0qHEk_xafo/0.jpg)](https://www.youtube.com/watch?v=P0qHEk_xafo)
 
-<iframe width="420" height="315"
-src="https://www.youtube.com/embed/P0qHEk_xafo">
-</iframe>
+[![Alt text](https://img.youtube.com/vi/VID/0.jpg)](https://www.youtube.com/watch?v=P0qHEk_xafo)
 
 
 ## The problem
