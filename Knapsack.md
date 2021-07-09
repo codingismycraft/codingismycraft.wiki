@@ -306,3 +306,36 @@ And following the algortithm that is describe above we end up with the following
 ![knapsack-table-1](https://user-images.githubusercontent.com/67707281/125003761-ec6e5e80-e025-11eb-9c15-bb5eea4d6842.png)
 
 The last item which (with the red background) is the solution of the problem in terms of the maximum value that consists of items that can fit in the bag.
+
+Now, although we have the maximum value that can be carried we still
+have not solved our problem entirely.  What we are missing it the 
+items that are contained in the bag.  To find them we can follow
+this steps:
+
+Check the previous value in the **same** bag; in our case this value is
+26 which is the same as the last item.  Note that this means that the 
+last item is NOT contained in the bag, so let's make the previous 
+value the current one (in this case we are talking about the item
+in the (5, 10) position of table.
+
+Follow the same approach for the new current item (5, 10) we notice that
+its previous value is 20 which is less than 26 thus the item was included
+in the best solution. So, by now we know that the contents of the bag are
+
+running_solution = [Item[4]] while its weight is 5.
+
+Since the total capacity of the bag is 10 we can see that the rest of
+the items in the solution must be coming from the bag with weight 10 - 5 = 5.
+
+or
+
+solution = running_solution + solution(5)
+
+so we move the current item to (3, 5) which has the value 14 and continue
+the same procedure until the total value of the running solution 
+reaches the maximum value which we already know that it is 26.
+
+At this point the contents of the running_solution will be the items 
+subset that we are looking for.
+
+This procedure can be seen schematically here:
