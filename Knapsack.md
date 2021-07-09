@@ -1,5 +1,5 @@
 
-[![Alt text](https://img.youtube.com/vi/VID/0.jpg)](https://www.youtube.com/watch?v=P0qHEk_xafo)
+[![Knapsack video](https://img.youtube.com/vi/P0qHEk_xafo/0.jpg)](https://www.youtube.com/watch?v=P0qHEk_xafo)
 
 
 ## The problem
