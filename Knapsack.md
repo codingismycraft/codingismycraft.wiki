@@ -343,3 +343,6 @@ At this point the contents of the running_solution will be the items
 subset that we are looking for.
 
 This procedure can be seen schematically here:
+
+![items-selection](https://user-images.githubusercontent.com/67707281/125007378-0f9d0c00-e02e-11eb-9339-317ecdbb01ac.png)
+
