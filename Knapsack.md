@@ -362,10 +362,12 @@ capacity of the knapsack.
 
 **Time Complexity**
 
-Since we are iterating though all of the elements of the N x M table the **time** complexity of the dynamic solution is O(N*M). 
+Since we are iterating though all of the elements of the N x M table the **time** complexity of the dynamic solution is ![CodeCogsEqn (2)](https://user-images.githubusercontent.com/67707281/125008813-4d4f6400-e031-11eb-87c5-2fa8675d869f.gif).
+. 
 
 **Space Complexity**
 
-Since we are allocating an N X M table the **space** complexity will be O(N*W)
+Since we are allocating an N X M table the **space** complexity will be ![CodeCogsEqn (2)](https://user-images.githubusercontent.com/67707281/125008813-4d4f6400-e031-11eb-87c5-2fa8675d869f.gif).
+
 
 
