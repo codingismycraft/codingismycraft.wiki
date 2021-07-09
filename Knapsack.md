@@ -1,3 +1,6 @@
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/P0qHEk_xafo/0.jpg)](https://www.youtube.com/watch?v=P0qHEk_xafo)
+
+
 ## The problem
 
 We have a set of items; each item have a **weight** and a **value**
