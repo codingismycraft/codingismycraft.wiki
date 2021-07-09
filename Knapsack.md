@@ -366,6 +366,6 @@ Since we are iterating though all of the elements of the N x M table the **time*
 
 **Space Complexity**
 
-Since we are allocating an N X M table the space complexity will be O(N*W)
+Since we are allocating an N X M table the **space** complexity will be O(N*W)
 
 
