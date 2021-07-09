@@ -346,3 +346,14 @@ This procedure can be seen schematically here:
 
 ![items-selection](https://user-images.githubusercontent.com/67707281/125007378-0f9d0c00-e02e-11eb-9339-317ecdbb01ac.png)
 
+From the above picture we see that the selected items are:
+
+|index|Value    |      Weight    |
+|-----|---------|:--------------:|
+|1    | 2       |     1          |
+|3    | 12      |     4          |
+|4    | 12      |     5          |
+
+Adding up their values we get 26 which is what we are expecting
+while adding up the weights we get 10 which equal the maximum
+capacity of the knapsack.
