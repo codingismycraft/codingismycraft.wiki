@@ -307,6 +307,10 @@ And following the algortithm that is describe above we end up with the following
 
 The last item which (with the red background) is the solution of the problem in terms of the maximum value that consists of items that can fit in the bag.
 
+
+
+## Finding the items subset that maximizes the value
+
 Now, although we have the maximum value that can be carried we still
 have not solved our problem entirely.  What we are missing it the 
 items that are contained in the bag.  To find them we can follow
