@@ -357,3 +357,15 @@ From the above picture we see that the selected items are:
 Adding up their values we get 26 which is what we are expecting
 while adding up the weights we get 10 which equal the maximum
 capacity of the knapsack.
+
+## Complexity
+
+**Time Complexity**
+
+Since we are iterating though all of the elements of the N x M table the **time** complexity of the dynamic solution is O(N*M). 
+
+**Space Complexity**
+
+Since we are allocating an N X M table the space complexity will be O(N*W)
+
+
