@@ -60,6 +60,18 @@ Once we have connected to the internet we start the installation process by runn
 ```
 archinstall 
 ```
+## Install git
+```
+ sudo pacman -S git
+```
+
+### Install google chrome
+```
+cd 
+git clone https://aur.archlinux.org/google-chrome.git
+cd google-chrome/
+google-chrome-stable 
+```
 
 
 
