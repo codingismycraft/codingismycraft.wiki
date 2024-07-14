@@ -70,11 +70,9 @@ archinstall
 cd 
 git clone https://aur.archlinux.org/google-chrome.git
 cd google-chrome/
+makepkg -is
 google-chrome-stable 
 ```
-
-
-
 
 ## Install vim from source
 
