@@ -8,8 +8,8 @@ see the mac addresses which means that we need to connect to the internet.
 We need to find the find the name of the wi-fi device we use the output of the above command and in most cases
 it will be something like `wlan0`.  Once we have this name we can follow these steps to connect:
 
-- Run the 'iwctl' which will activate a secondary command prompt.
-- Run the command
+- Run the `iwctl` which will activate a secondary command prompt.
+- To see the available Wi-FI networks run the following command:
 ```
 [iwd]# station wlan0 get-networks
 ```
