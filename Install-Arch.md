@@ -45,6 +45,14 @@ systemctl start iwd
 ```
 
 
+## Install arch 
+Once we have connected to the internet we start the installation process by running the following command:
+
+```
+archinstall 
+```
+
+
 
 
 ## Install vim from source
