@@ -21,6 +21,30 @@ iwctl --passphrase "<password>" station wlan0 connect <network-name>
 ```
 now typing `ip addr show` should show the ip address that is assigned to the wireless device and we should be ready to go.
 
+### Possible error
+
+When you run the iwctl you should see the following output:
+
+![image](https://github.com/user-attachments/assets/16cf92dc-1d9c-40dc-ac3c-ab80aa8a9be9)
+
+if instead of enabled you see that the NetworkConfiguration is not enabled then you need to do the following:
+
+- Create or update the file called `/etc/iwd/main.conf` adding to it the following section:
+
+```
+[General]
+EnableNetworkConfiguration=true
+```
+
+- Stop / restart the `iwd` service:
+
+```
+systemctl stop iwd
+systemctl start iwd
+
+```
+
+
 
 
 ## Install vim from source
