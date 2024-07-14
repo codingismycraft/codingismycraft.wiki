@@ -1,3 +1,10 @@
+## Connect to Wi-Fi if needed
+
+If installing on a computer without direct connection to internet and using a Wi-Fi we need to connect to it.
+
+We can verify if we are connected to the internet by running the `ip addr show` command and check if we only 
+see the mac addresses which means that we need to connect to the internet.
+
 ## Install vim from source
 
 ```
