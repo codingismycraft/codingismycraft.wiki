@@ -13,7 +13,13 @@ it will be something like `wlan0`.  Once we have this name we can follow these s
 ```
 [iwd]# station wlan0 get-networks
 ```
+- Once you find the network name to connect to then type `exit` to get to the command line and run the following command:
 
+```
+iwctl --passphrase "<password>" station wlan0 connect <network-name>
+
+```
+now typing `ip addr show` should show the ip address that is assigned to the wireless device and we should be ready to go.
 
 
 
