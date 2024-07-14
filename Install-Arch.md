@@ -5,6 +5,18 @@ If installing on a computer without direct connection to internet and using a Wi
 We can verify if we are connected to the internet by running the `ip addr show` command and check if we only 
 see the mac addresses which means that we need to connect to the internet.
 
+We need to find the find the name of the wi-fi device we use the output of the above command and in most cases
+it will be something like `wlan0`.  Once we have this name we can follow these steps to connect:
+
+- Run the 'iwctl' which will activate a secondary command prompt.
+- Run the command
+```
+[iwd]# station wlan0 get-networks
+```
+
+
+
+
 ## Install vim from source
 
 ```
