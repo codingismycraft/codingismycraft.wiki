@@ -73,6 +73,7 @@ cd google-chrome/
 makepkg -is
 google-chrome-stable 
 ```
+Add a keyboard shortcut from `Ctrl + Alt + b` to `google-chrome-stable`
 
 ## Install vim from source
 
