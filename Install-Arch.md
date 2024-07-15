@@ -93,10 +93,13 @@ sudo make install
 ```
 
 ## Use X11 instead of Wayland
+Edit the following file:
+```
+ sudo vim /etc/gdm/custom.conf 
+```
+and uncomment the following line:
 
 ```
- /etc/gdm/custom.conf file and uncomment the following line:
-
 #WaylandEnable=false
 ```
 
