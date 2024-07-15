@@ -146,3 +146,22 @@ cd dotfiles
 ./install.sh
 ```
 
+Start vim and run the following:
+```
+PluginInstall
+```
+At this point your vim screen should look similar to the following:
+
+![image](https://github.com/user-attachments/assets/33043e41-2c6a-44ca-a696-7533bb4b090a)
+ 
+To fix the above error message displayed in red:
+
+```
+cd ~.vim/bundle/YouCompleteMe
+sudo pacman -S cmake
+./install.py
+```
+
+Now starting vim the red message should not be there any more.
+
+
