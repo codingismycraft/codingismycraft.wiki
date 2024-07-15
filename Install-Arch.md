@@ -128,3 +128,8 @@ in this question select the first option:
 ```
 Add the `Ctrl + Alt + T` keyboard shortcut to konsole
 
+## Install conky
+
+```
+sudo pacman -S conky
+```
