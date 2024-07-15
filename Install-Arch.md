@@ -180,5 +180,9 @@ sudo pacman -S virtualbox
  In this question answer 2
 ![image](https://github.com/user-attachments/assets/97b5feaf-ea8b-4fc3-8137-1c6a57036799)
 
+## Install vagrant
 
+```
+sudo pacman -S vagrant
+```
 
