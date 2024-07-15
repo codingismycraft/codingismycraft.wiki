@@ -172,3 +172,13 @@ Now starting vim the red message should not be there any more.
 tmux
 ```
 From the tmux session press prefix + I (capital i, as in Install) to fetch the plugin.
+
+## Install virtualbox
+```
+sudo pacman -S virtualbox
+```
+ In this question answer 2
+![image](https://github.com/user-attachments/assets/97b5feaf-ea8b-4fc3-8137-1c6a57036799)
+
+
+
