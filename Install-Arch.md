@@ -62,7 +62,11 @@ archinstall
 ```
 ## Install git
 ```
- sudo pacman -S git
+cd
+sudo pacman -S git
+git config --global user.name "<your-name>"
+git config --global user.email "<your-email>"
+mkdir ~/repos
 ```
 
 ### Install google chrome
