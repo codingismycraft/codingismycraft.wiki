@@ -114,3 +114,15 @@ sudo pacman -S tmux
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ```
 
+## Install konslole
+
+```
+sudo pacman -S konsole
+```
+
+in this question select the first option:
+```
+:: There are 2 providers available for qt6-multimedia-backend:
+:: Repository extra
+   1) qt6-multimedia-ffmpeg  2) qt6-multimedia-gstreamer
+```
