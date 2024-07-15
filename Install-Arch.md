@@ -126,3 +126,5 @@ in this question select the first option:
 :: Repository extra
    1) qt6-multimedia-ffmpeg  2) qt6-multimedia-gstreamer
 ```
+Add the `Ctrl + Alt + T` keyboard shortcut to konsole
+
