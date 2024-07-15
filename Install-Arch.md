@@ -199,6 +199,14 @@ First you need to get the name of the Wi-Fi device by running:
 ip addr show
 ```
 
+the wi-fi device will looks as follows:
+
+```
+3: wlan0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether bc:03:58:2e:27:4b brd ff:ff:ff:ff:ff:ff
+
+```
+in this case the wi-fi device is `wlan0` for example.
 
 ```
 ip link set <interface> down
