@@ -187,3 +187,17 @@ sudo pacman -S virtualbox
 sudo pacman -S vagrant
 ```
 
+## Connect to the WiFi
+
+If your computer is connecting to the internet using Wi-Fi then you need to 
+run the following to make it visible to the rest of the lan (for more you 
+can read [here](https://wiki.archlinux.org/title/Ad-hoc_networking)
+
+
+```
+ip link set <interface> down
+sudo iw <interface> set type ibss
+ip link set <interface> up
+sudo systemctl restart ssh.d
+```
+
