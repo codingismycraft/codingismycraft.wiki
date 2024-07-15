@@ -78,7 +78,7 @@ Add a keyboard shortcut from `Ctrl + Alt + b` to `google-chrome-stable`
 ## Install vim from source
 
 ```
-sudo pacman -S vim
+sudo pacman -Rs vim
  
 git clone https://github.com/vim/vim.git
  
