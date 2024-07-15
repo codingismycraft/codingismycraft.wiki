@@ -116,6 +116,7 @@ Use the `gnome-tweaks` utility.
 ```
 sudo pacman -S tmux
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
+sudo pacman -S xclip
 ```
 
 ## Install konslole
