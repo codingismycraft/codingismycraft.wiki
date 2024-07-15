@@ -146,6 +146,8 @@ cd dotfiles
 ./install.sh
 ```
 
+#### Complete the vim installation
+
 Start vim and run the following:
 ```
 PluginInstall
@@ -164,4 +166,9 @@ sudo pacman -S cmake
 
 Now starting vim the red message should not be there any more.
 
+#### Complete the tmux installation
 
+```
+tmux
+```
+From the tmux session press prefix + I (capital i, as in Install) to fetch the plugin.
