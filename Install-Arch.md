@@ -137,3 +137,12 @@ Add the `Ctrl + Alt + T` keyboard shortcut to konsole
 ```
 sudo pacman -S conky
 ```
+## Install dotfiles
+
+```
+cd ~/repos
+git clone https://github.com/codingismycraft/dotfiles.git
+cd dotfiles
+./install.sh
+```
+
