@@ -191,7 +191,13 @@ sudo pacman -S vagrant
 
 If your computer is connecting to the internet using Wi-Fi then you need to 
 run the following to make it visible to the rest of the lan (for more you 
-can read [here](https://wiki.archlinux.org/title/Ad-hoc_networking)
+can read [here](https://wiki.archlinux.org/title/Ad-hoc_networking).
+
+First you need to get the name of the Wi-Fi device by running:
+
+```
+ip addr show
+```
 
 
 ```
