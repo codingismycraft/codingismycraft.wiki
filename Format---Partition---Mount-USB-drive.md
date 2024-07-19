@@ -20,3 +20,10 @@ Number  Start   End     Size    File system  Name         Flags
  1      2097kB  4001GB  4001GB  ext4         jp-backup-1
 
 ```
+
+```
+sudo mkfs.ext4 /dev/sda1
+sudo e2label /dev/sda1 T9
+sudo mkdir /run/media/john/T9
+sudo mount /dev/sda1 /run/media/john/T9/
+```
