@@ -26,4 +26,5 @@ sudo mkfs.ext4 /dev/sda1
 sudo e2label /dev/sda1 T9
 sudo mkdir /run/media/john/T9
 sudo mount /dev/sda1 /run/media/john/T9/
+sudo chown -Rv john:john /run/media/john/T9/
 ```
