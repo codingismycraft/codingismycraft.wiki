@@ -22,7 +22,21 @@ sudo alsactl store
 ```
 which will create the following configuration file `~/.config/asound.state`
 
+### Reload alsa settings upon booting:
 
+Create the following file: `~/.config/autostart/alsasettings.desktop`
+
+with the following content:
+
+```
+[Desktop Entry]
+Type=Application
+Terminal=false
+Name=alsarestore
+Exec=alsactl --file ~/.config/asound.state restore
+
+```
 
 
 See [also](https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture#Unmute_with_amixer) 
+[and this] (https://ubuntu-mate.community/t/storing-alsamixer-settings/16953)
