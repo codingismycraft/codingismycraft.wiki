@@ -1,3 +1,5 @@
+The most useful utility when it comes to sound in arch is `alsamixer`
+
 To unmute sound card:
 
 ```
