@@ -14,13 +14,15 @@ we can control the speakers from the following screen by pressing the `m` key wh
 ![image](https://github.com/user-attachments/assets/65cac4ae-0935-4f00-a380-0aab2caeb435)
 
 
+### Save the alsa settings
 
-
-Also we can unmute a sound card from the command line:
-
+To save the alsa settings as they are created by alsamixer:
 ```
-amixer sset Master unmute
-
+sudo alsactl store
 ```
+which will create the following configuration file `~/.config/asound.state`
+
+
+
 
 See [also](https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture#Unmute_with_amixer) 
