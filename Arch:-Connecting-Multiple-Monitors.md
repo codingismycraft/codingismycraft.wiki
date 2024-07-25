@@ -59,6 +59,12 @@ Using this UI we can adjust the sequence of the monitors, select the primary dis
 
 we can select the settings for each individual monitor.
 
+The above configuration looks as follows:
+
+![image](https://github.com/user-attachments/assets/d9f5b54b-8775-460b-b9c6-25d80c2ae6ad)
+
+
+
 ## Where the config is saved 
 The monitor configuration is stored under the `~/.config/monitors.xml`. If you mess up during the configuration 
 you can always delete this file and start from the beginning. 
