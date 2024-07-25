@@ -12,3 +12,13 @@ consider the  `Nvidia RTX 4070`
 
 note that it has one HDMI and three Display Ports thus we will connect one of the monitors using
 and HDMI cable and we will also need two more Display Port cables to connect 3 monitors.
+
+### Connecting to laptop
+
+Connecting multiple monitors to a laptop is a bit more tricky.
+
+I have tried several USB-C extension cables with no success in the beginning (due to 
+missing or incompatible drivers).  
+
+Finally I discovered the 
+
