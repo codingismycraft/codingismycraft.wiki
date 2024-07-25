@@ -21,4 +21,6 @@ I have tried several USB-C extension cables with no success in the beginning (du
 missing or incompatible drivers).  
 
 Finally I discovered the 
+![image](https://github.com/user-attachments/assets/4c552fc4-0c39-4224-9b80-134d4c876dd0)
+
 
