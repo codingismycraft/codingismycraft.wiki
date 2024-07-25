@@ -1,6 +1,6 @@
 ## Physically Connecting The Monitors 
 
-### Graphics card with multiple HDMI - Display Ports
+### Connecting to Desktop
 
 The easier case to connect multiple monitors would be to have a graphics card with multiple 
 HDMI - Display Ports (usually this assumes that the installation is held on a desktop).
@@ -25,6 +25,28 @@ Finally I discovered the  `StarTech.com 3-Port USB-C Multi-Monitor Adapter` that
 ![image](https://github.com/user-attachments/assets/d2897c0d-3dff-48f4-9600-14d2a5fd96b5)
 
 which allowed me to connect all three monitors using Display Port(s).
+
+## Configuring the display
+
+After you have the monitors connected you must reboot and use the `xrandr` command to list the available monitors.
+
+In my case using a laptop with an NVIDIA card this is what the output looks like:
+
+```
+$ xrandr --listmonitors
+
+Monitors: 4
+ 0: +*DP-1-1-1-2 1920/530x1080/290+1080+0  DP-1-1-1-2
+ 1: +eDP-1 1280/344x800/193+1080+1080  eDP-1
+ 2: +DP-1-1-2 1080/530x1920/290+3000+0  DP-1-1-2
+ 3: +DP-1-1-1-1 1080/530x1920/290+0+0  DP-1-1-1-
+```
+
+The 0 indexed monitor which is followed by a `+` is the primary display (build-in laptop monitor) while
+the others are the external monitors.
+
+
+
 
 
 
