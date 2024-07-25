@@ -46,6 +46,18 @@ The 0 indexed monitor which is followed by a `+` is the primary display (build-i
 the others are the external monitors.
 
 
+## Using Gnome UI
+The simpler way to configure the monitors when using GNOME is by using the `Settings|Displays' UI 
+as can be seen here. 
+
+Note that we can select either Join or Mirror, while for this example we have selected `Join`.
+
+![image](https://github.com/user-attachments/assets/750c81e3-4376-4695-9d58-8bcc16b9e728)
+
+Using this UI we can adjust the sequence of the monitors, select the primary display and from this screen
+![image](https://github.com/user-attachments/assets/ad62c57f-ec61-4623-9c0a-2979b4583318)
+
+we can select the settings for each individual monitor.
 
 
 
