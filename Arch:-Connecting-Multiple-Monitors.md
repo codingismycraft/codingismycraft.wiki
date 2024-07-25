@@ -59,6 +59,100 @@ Using this UI we can adjust the sequence of the monitors, select the primary dis
 
 we can select the settings for each individual monitor.
 
+## Where the config is saved 
+The monitor configuration is stored under the `~/.config/monitors.xml`. If you mess up during the configuration 
+you can always delete this file and start from the beginning. 
+
+For the above set up it looks as follows:
+
+```
+<monitors version="2">
+  <configuration>
+    <logicalmonitor>
+      <x>1080</x>
+      <y>1080</y>
+      <scale>1</scale>
+      <monitor>
+        <monitorspec>
+          <connector>eDP-1</connector>
+          <vendor>AUO</vendor>
+          <product>0xd0a2</product>
+          <serial>0x00000000</serial>
+        </monitorspec>
+        <mode>
+          <width>1280</width>
+          <height>800</height>
+          <rate>59.987</rate>
+        </mode>
+      </monitor>
+    </logicalmonitor>
+    <logicalmonitor>
+      <x>3000</x>
+      <y>0</y>
+      <scale>1</scale>
+      <transform>
+        <rotation>left</rotation>
+        <flipped>no</flipped>
+      </transform>
+      <monitor>
+        <monitorspec>
+          <connector>DP-1-1-2</connector>
+          <vendor>MSI</vendor>
+          <product>MSI MP243X</product>
+          <serial>PB5H404401143</serial>
+        </monitorspec>
+        <mode>
+          <width>1920</width>
+          <height>1080</height>
+          <rate>99.999</rate>
+        </mode>
+      </monitor>
+    </logicalmonitor>
+    <logicalmonitor>
+      <x>0</x>
+      <y>0</y>
+      <scale>1</scale>
+      <transform>
+        <rotation>left</rotation>
+        <flipped>no</flipped>
+      </transform>
+      <monitor>
+        <monitorspec>
+          <connector>DP-1-1-1-1</connector>
+          <vendor>MSI</vendor>
+          <product>MSI MP243X</product>
+          <serial>PB5H404401155</serial>
+        </monitorspec>
+        <mode>
+          <width>1920</width>
+          <height>1080</height>
+          <rate>99.999</rate>
+        </mode>
+      </monitor>
+    </logicalmonitor>
+    <logicalmonitor>
+      <x>1080</x>
+      <y>0</y>
+      <scale>1</scale>
+      <primary>yes</primary>
+      <monitor>
+        <monitorspec>
+          <connector>DP-1-1-1-2</connector>
+          <vendor>MSI</vendor>
+          <product>MSI MP243X</product>
+          <serial>PB5H404401163</serial>
+        </monitorspec>
+        <mode>
+          <width>1920</width>
+          <height>1080</height>
+          <rate>99.999</rate>
+        </mode>
+      </monitor>
+    </logicalmonitor>
+  </configuration>
+</monitors>
+
+```
 
 
 
