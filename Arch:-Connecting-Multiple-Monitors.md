@@ -17,6 +17,10 @@ and HDMI cable and we will also need two more Display Port cables to connect 3 m
 
 Connecting multiple monitors to a laptop is a bit more tricky.
 
+The monitors I am using here are 3  [MSI 23.8" IPS MP243X](https://www.amazon.com/MSI-MP251-24-5-inch-Adaptive-Synch-Mountable/dp/B0CJKVT223/ref=asc_df_B0CJKVT223/?tag=hyprod-20&linkCode=df0&hvadid=692875362841&hvpos=&hvnetw=g&hvrand=17132868734023574948&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9004417&hvtargid=pla-2281435180018&mcid=4952023895b93980906a67d9da7770bd&hvocijid=17132868734023574948-B0CJKVT223-&hvexpln=73&gad_source=1&th=1)
+
+
+
 I have tried several USB-C extension cables with no success in the beginning (due to 
 missing or incompatible drivers).  
 
