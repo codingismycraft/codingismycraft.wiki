@@ -26,7 +26,7 @@ Finally I discovered the  `StarTech.com 3-Port USB-C Multi-Monitor Adapter` that
 
 which allowed me to connect all three monitors using Display Port(s).
 
-## Configuring the display
+## Verifying connected monitors. 
 
 After you have the monitors connected you must reboot and use the `xrandr` command to list the available monitors.
 
