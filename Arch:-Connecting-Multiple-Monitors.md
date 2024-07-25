@@ -46,7 +46,7 @@ The 0 indexed monitor which is followed by a `+` is the primary display (build-i
 the others are the external monitors.
 
 
-## Using Gnome UI
+## Configuring using Gnome UI
 The simpler way to configure the monitors when using GNOME is by using the `Settings|Displays' UI 
 as can be seen here. 
 
