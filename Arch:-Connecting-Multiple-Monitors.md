@@ -20,7 +20,11 @@ Connecting multiple monitors to a laptop is a bit more tricky.
 I have tried several USB-C extension cables with no success in the beginning (due to 
 missing or incompatible drivers).  
 
-Finally I discovered the 
-![image](https://github.com/user-attachments/assets/4c552fc4-0c39-4224-9b80-134d4c876dd0)
+Finally I discovered the  `StarTech.com 3-Port USB-C Multi-Monitor Adapter` that can seen here:
+
+![image](https://github.com/user-attachments/assets/d2897c0d-3dff-48f4-9600-14d2a5fd96b5)
+
+which allowed me to connect all three monitors using Display Port(s).
+
 
 
