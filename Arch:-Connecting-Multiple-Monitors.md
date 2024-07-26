@@ -30,6 +30,18 @@ Finally I discovered the  `StarTech.com 3-Port USB-C Multi-Monitor Adapter` that
 
 which allowed me to connect all three monitors using Display Port(s).
 
+## Verify that X11 is used
+
+```
+$ loginctl
+SESSION  UID USER SEAT  LEADER CLASS   TTY  IDLE SINCE
+      3 1000 john seat0 1386   user    tty2 no   -    
+      4 1000 john -     1402   manager -    no   
+
+$ loginctl show-session 3 -p Type
+Type=x11
+```
+
 ## Verifying connected monitors. 
 
 After you have the monitors connected you must reboot and use the `xrandr` command to list the available monitors.
