@@ -7,6 +7,16 @@ share the host's clipboard:
 ## Sample of Vagrant File
 
 ```
+
+$script = <<SCRIPT
+sudo apt update
+sudo apt-get purge vim
+sudo apt-get autoremove
+sudo apt update
+sudo apt install xclip -y
+sudo apt install vim-gtk3 -y
+SCRIPT
+
 Vagrant.configure("2") do |config|
   config.vm.box = "bento/ubuntu-22.04"
   config.ssh.forward_agent = true
