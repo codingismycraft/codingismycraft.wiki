@@ -95,6 +95,11 @@ cd vim/src
  
 sudo make install
 ```
+## Check if using Wayland
+
+```
+echo $XDG_SESSION_TYPE
+```
 
 ## Use X11 instead of Wayland
 Edit the following file:
